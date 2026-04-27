@@ -1,0 +1,11 @@
+langchain 
+wikipedia 
+langchain-community 
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+langgraph
+PyGithub
+python-dotenv
+pydantic
+duckduckgo-search
